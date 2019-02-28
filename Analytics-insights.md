@@ -1,5 +1,8 @@
 # Age 8 Analytics
 
+## Scores
+[[wiki_info/user_scores]]
+
 ## Distribution of Buildings (Average players vs. Top Two players):
 * 38% vs. 8% Houses
 * 19% vs. 4% Pastures

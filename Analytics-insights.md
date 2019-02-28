@@ -13,3 +13,10 @@
 * 1% vs. 2% Labs 
 * 0.5% vs. 2% Taverns
 * 0.25% vs. 0.75% Monster Lairs
+
+## Distribution of Troops (Average players vs. Top Two players):
+* 49% vs. 68% Peasant
+* 27% vs. 16% Archer
+* 14% vs. 13% Elite
+* 10% vs. 3% Soldier
+* 0.10% vs. 0.15% Monster

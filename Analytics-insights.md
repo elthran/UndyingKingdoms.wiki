@@ -23,3 +23,6 @@
 * 14% vs. 13% Elite
 * 10% vs. 3% Soldier
 * 0.10% vs. 0.15% Monster
+
+## Population Growth by Player
+![](https://github.com/elthran/UndyingKingdoms/raw/master/wiki_info/user_population.png)

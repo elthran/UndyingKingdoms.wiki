@@ -1,7 +1,7 @@
 # Age 8 Analytics
 
 ## Scores
-[[wiki_info/user_scores.png]]
+![](https://github.com/elthran/UndyingKingdoms/raw/master/wiki_info/user_scores.png)
 
 ## Distribution of Buildings (Average players vs. Top Two players):
 * 38% vs. 8% Houses

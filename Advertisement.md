@@ -6,5 +6,5 @@ The game plans to reset monthly, so you can try different races and tactics with
 
 Currently the game is in alpha; it is playable with most of the core content but very little front-end (so it looks awful) . Currently we are playing weekly to bi-weekly bouts, while we balance and test and then push updates and fixes between bouts. Currently we have 4-5 active players, but I would love to find 1 or 2 more people to help test the game.
 
-If you are interested, here is a link to the game: https://undyingkingdoms.pythonanywhere.com/login/
+If you are interested, here is a link to the game: https://www.undyingkingdoms.com/login/
  Even if you are not great at these games, I'd still love to have a few people to try it out and post feedback in our forum. Anything helps!

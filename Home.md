@@ -1,3 +1,4 @@
+## Source Code Structure
 The basic design of the game:
 
 - `app/` - the main game directory, most things are in here.
